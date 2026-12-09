@@ -1,0 +1,68 @@
+color: #b300ff;
+            margin-top: 0;
+            font-size: 18px;
+        }
+        .step-card p {
+            color: #aaaaaa;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        /* Animation Delays */
+        .step-1 { animation-delay: 0.2s; }
+        .step-2 { animation-delay: 0.6s; }
+        .step-3 { animation-delay: 1.0s; }
+        .step-4 { animation-delay: 1.4s; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(0, 255, 204, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 255, 204, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 255, 204, 0); }
+        }
+        @keyframes shimmer {
+            100% { transform: translateX(100%); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>⚡ AGENTFI WORKFLOW ⚡</h1>
+        <div class="badge">Live on Base</div>
+    </div>
+
+    <div class="workflow-container">
+
+        <div class="step-card step-1">
+            <h2>1. INTENT</h2>
+            <p>The user requests a financial action. No complex UIs, no seed phrases. Just a natural language command.</p>
+        </div>
+
+        <div class="step-card step-2">
+            <h2>2. ANALYSIS</h2>
+            <p>The AI Agent processes the intent. It scans the blockchain, checks gas fees, and calculates the optimal execution path.</p>
+        </div>
+
+        <div class="step-card step-3">
+            <h2>3. EXECUTION</h2>
+            <p>The Autonomous Wallet takes control. It signs the transaction securely using scoped permissions and spend limits.</p>
+        </div>
+
+        <div class="step-card step-4">
+            <h2>4. SETTLEMENT</h2>
+            <p>The transaction is settled instantly on Base L2. The AI reports back to the user: "Mission Accomplished."</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+EOFpython -m http.server 8080
+
+~ $
