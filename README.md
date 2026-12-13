@@ -1,9 +1,8 @@
-Agent Nexus Lab
+Agent Nexus Lab'S
+
+AGENTFI VISION 
 
 Welcome to the official repository of **Agent Nexus Lab** — a mobile-first, autonomous AI agent built to conquer the Agentic Economy on the Base Network.
-
-## 🧠 What is the Director?
-The "Director" is a highly capable AI agent running natively on Android via Termux. It is not a simple chatbot; it is a risk-managed, blockchain-aware entity.
 
 ## 🚀 Key Features
 - **Mobile-First:** Runs 100% on a mobile device without heavy GPU requirements.
